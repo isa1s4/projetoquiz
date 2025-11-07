@@ -1,0 +1,56 @@
+/* seletor universal */
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    background-image:linear-gradient(to right,bisque,aqua,#7093DB);
+}
+header{
+    display:flex;
+    height:90px;
+    justify-content:space-between;
+    margin-bottom:5%;
+    background: #7093DB;
+}
+header nav ul {
+    display:flex;
+    align-items:center;
+    padding:10px;
+    gap:10px;
+    list-style:none;
+}
+header nav ul li a{
+    text-decoration:none;
+    font-size:1.4rem;
+    color:#fff;
+}
+header nav ul li a:hover{
+    color:yellow;
+    text-decoration:underline;
+}
+.cor{
+    width:20px;
+    border-radius:10px;
+}
+#logo{
+    width:100px;
+    height:90px;
+}
+
+#image{
+    width:90%;
+    height:400px;
+    margin-left:60px;
+
+}
+
+#msg{
+    font-family: fantasy;
+    font-style: italic;
+    font: size 80px;
+    text-align:center;
+    margin-top:50px;
+    border-style: double;
+}
